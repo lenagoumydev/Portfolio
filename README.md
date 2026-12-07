@@ -20,7 +20,6 @@
 
 Je suis étudiante en informatique, spécialisée en **réseaux, infrastructure et automatisation**. Ce dépôt regroupe mes travaux pratiques, mes labs et mes projets — de la conception de topologies Cisco à l'automatisation d'infrastructure avec Terraform et Ansible, en passant par quelques bases en développement web.
 
-> *Remplace ce paragraphe par ta propre présentation : ton parcours, ton école, ce que tu recherches (stage, alternance...).*
 
 ---
 
@@ -50,55 +49,40 @@ Je suis étudiante en informatique, spécialisée en **réseaux, infrastructure 
 
 ---
 
-## 📂 Projets mis en avant
+## 📂 Projets
 
-<table>
-<tr>
-<td width="50%">
+<!-- PROJECTS:START -->
 
-### 🌐 Topologies réseau Cisco
-Conception et configuration de plusieurs topologies réseau (VLAN, routage, sécurité) réalisées sous Cisco Packet Tracer.
+### 🌐 Réseau — Cisco Packet Tracer
 
-**Stack :** Cisco IOS, Packet Tracer
-[![Voir le projet](https://img.shields.io/badge/Voir-topology--1-2C5F8A?style=flat-square)](https://github.com/lenagoumydev/Portfolio/tree/main/topology-1)
-[![Voir le projet](https://img.shields.io/badge/Voir-topology--2-2C5F8A?style=flat-square)](https://github.com/lenagoumydev/Portfolio/tree/main/topology-2)
-[![Voir le projet](https://img.shields.io/badge/Voir-topology--3-2C5F8A?style=flat-square)](https://github.com/lenagoumydev/Portfolio/tree/main/topology-3)
-[![Voir le projet](https://img.shields.io/badge/Voir-topology--4-2C5F8A?style=flat-square)](https://github.com/lenagoumydev/Portfolio/tree/main/topology-4)
+| Projet | Description | Stack |
+|---|---|---|
+| [**Topologie 1 — VLANs & routage inter-VLAN**](https://github.com/lenagoumydev/Portfolio/tree/main/topology-1) | LAN segmenté en VLANs (IT, Marketing, Direction, serveurs) avec router-on-a-stick et DHCP relay. | ![Cisco IOS](https://img.shields.io/badge/Cisco%20IOS-2C5F8A?style=flat-square) ![VLAN](https://img.shields.io/badge/VLAN-2C5F8A?style=flat-square) ![802.1Q](https://img.shields.io/badge/802.1Q-2C5F8A?style=flat-square) ![DHCP relay](https://img.shields.io/badge/DHCP%20relay-2C5F8A?style=flat-square) |
+| [**Topologie 2 — VTP & services centralisés**](https://github.com/lenagoumydev/Portfolio/tree/main/topology-2) | Propagation automatique des VLANs avec VTP, serveurs DHCP/DNS/Web dédiés et conteneur Docker de gestion des configs. | ![Cisco IOS](https://img.shields.io/badge/Cisco%20IOS-2C5F8A?style=flat-square) ![VTP](https://img.shields.io/badge/VTP-2C5F8A?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2C5F8A?style=flat-square) |
+| [**Topologie 3 — Haute disponibilité HSRP**](https://github.com/lenagoumydev/Portfolio/tree/main/topology-3) | Deux routeurs en actif/passif avec HSRP (preempt), VTP, routage inter-VLAN et DHCP relay. | ![Cisco IOS](https://img.shields.io/badge/Cisco%20IOS-2C5F8A?style=flat-square) ![HSRP](https://img.shields.io/badge/HSRP-2C5F8A?style=flat-square) ![VTP](https://img.shields.io/badge/VTP-2C5F8A?style=flat-square) |
+| [**Topologie 4 — Router-on-a-stick minimal**](https://github.com/lenagoumydev/Portfolio/tree/main/topology-4) | Topologie de référence : 2 VLANs, 1 switch 2960, 1 routeur ISR4331, avec commandes de vérification. | ![Cisco IOS](https://img.shields.io/badge/Cisco%20IOS-2C5F8A?style=flat-square) ![VLAN](https://img.shields.io/badge/VLAN-2C5F8A?style=flat-square) ![Router-on-a-stick](https://img.shields.io/badge/Router--on--a--stick-2C5F8A?style=flat-square) |
 
-</td>
-<td width="50%">
+### ⚙️ Cloud & Infrastructure as Code
 
-### ⚙️ Infrastructure as Code
-Déploiement et provisionnement automatisé d'infrastructure combinant Terraform pour le provisioning et Ansible pour la configuration.
+| Projet | Description | Stack |
+|---|---|---|
+| [**Infrastructure AWS avec Terraform**](https://github.com/lenagoumydev/Portfolio/tree/main/terraform-ansible-v1) | Première prise en main de Terraform : instance EC2 Ubuntu, Security Group (SSH, HTTP, ICMP) dans un VPC. | ![Terraform](https://img.shields.io/badge/Terraform-2C5F8A?style=flat-square) ![AWS](https://img.shields.io/badge/AWS-2C5F8A?style=flat-square) ![EC2](https://img.shields.io/badge/EC2-2C5F8A?style=flat-square) |
 
-**Stack :** Terraform, Ansible
-[![Voir le projet](https://img.shields.io/badge/Voir-le%20projet-2C5F8A?style=flat-square)](https://github.com/lenagoumydev/Portfolio/tree/main/terraform-ansible-v1)
+### 📝 TP & exercices
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+| Projet | Description | Stack |
+|---|---|---|
+| [**TP 1**](https://github.com/lenagoumydev/Portfolio/tree/main/Tp-1) | Travaux pratiques de formation (énoncé PDF et réponses). | ![Réseau](https://img.shields.io/badge/R%C3%A9seau-2C5F8A?style=flat-square) |
+| [**TP 1 bis**](https://github.com/lenagoumydev/Portfolio/tree/main/Tp-1-bis) | Suite du TP 1 (énoncé PDF et réponses). | ![Réseau](https://img.shields.io/badge/R%C3%A9seau-2C5F8A?style=flat-square) |
+| [**TP dirigé**](https://github.com/lenagoumydev/Portfolio/tree/main/Tp-Dirigee) | TP dirigé avec son fichier Packet Tracer (projet 1). | ![Packet Tracer](https://img.shields.io/badge/Packet%20Tracer-2C5F8A?style=flat-square) |
 
-### 💻 TP dirigés & exercices
-Travaux pratiques réalisés dans le cadre de ma formation, couvrant divers aspects du réseau et des systèmes.
+### 🎨 Développement web
 
-**Stack :** Divers
-[![Voir le projet](https://img.shields.io/badge/Voir-le%20projet-2C5F8A?style=flat-square)](https://github.com/lenagoumydev/Portfolio/tree/main/Tp-Dirigée)
+| Projet | Description | Stack |
+|---|---|---|
+| [**HTML / CSS — Exemple d'article**](https://github.com/lenagoumydev/Portfolio/tree/main/HTML-CSS) | Premiers pas en front-end : page d'article structurée, stylée en CSS et animée en JavaScript. | ![HTML5](https://img.shields.io/badge/HTML5-2C5F8A?style=flat-square) ![CSS3](https://img.shields.io/badge/CSS3-2C5F8A?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-2C5F8A?style=flat-square) |
 
-</td>
-<td width="50%">
-
-### 🎨 Bases HTML/CSS
-Premiers pas en développement web front-end : structuration et mise en forme de pages.
-
-**Stack :** HTML5, CSS3
-[![Voir le projet](https://img.shields.io/badge/Voir-le%20projet-2C5F8A?style=flat-square)](https://github.com/lenagoumydev/Portfolio/tree/main/HTML-CSS%20)
-
-</td>
-</tr>
-</table>
-
-> *Remplace les descriptions ci-dessus par 1-2 phrases sur ce que fait vraiment chaque projet, et ajoute des captures d'écran si tu en as (diagrammes de tes topologies par ex.).*
+<!-- PROJECTS:END -->
 
 ---
 
@@ -108,10 +92,6 @@ Premiers pas en développement web front-end : structuration et mise en forme de
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=lenagoumydev&show_icons=true&theme=default&hide_border=true&title_color=2C5F8A&icon_color=2C5F8A&text_color=333333"/>
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lenagoumydev&layout=compact&hide_border=true&title_color=2C5F8A&text_color=333333"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=lenagoumydev&theme=default&hide_border=true&ring=2C5F8A&fire=2C5F8A" alt="streak"/>
 
 </div>
 
@@ -123,7 +103,7 @@ Premiers pas en développement web front-end : structuration et mise en forme de
 
 Ouverte aux opportunités de **stage / alternance** en réseau, infrastructure ou DevOps.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]((https://www.linkedin.com/in/lena-goumy-562405356/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lena-goumy-562405356/)
 [![Email](https://img.shields.io/badge/Email-2C5F8A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lena.goumypro@gmail.com)
 
 <br/>

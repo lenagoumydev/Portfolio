@@ -1,0 +1,7 @@
+# Fichiers de verrouillage Office
+~$*
+# Système / éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/

@@ -82,7 +82,7 @@ Le projet inclut un **conteneur Docker** nommé `gestionconfigcisco` destiné à
 docker compose up
  
 # Mode debug
-docker compose -f compose_debug.yaml up
+docker compose -f compose.debug.yaml up
  
 # Build manuel
 docker build -t gestionconfigcisco .
@@ -106,7 +106,7 @@ docker run --rm gestionconfigcisco
 | `192_168_30.10`        | Adresse IP statique du poste RH (192.168.30.10/24) |
 | `Dockerfile`           | Image Docker pour la gestion des configurations Cisco |
 | `compose.yaml`         | Démarrage standard du conteneur |
-| `compose_debug.yaml`   | Démarrage en mode debug |
+| `compose.debug.yaml`   | Démarrage en mode debug |
  
 ---
  
@@ -139,7 +139,7 @@ docker compose up --build
 topologie-2/
 ├── Dockerfile               # Image Docker gestionconfigcisco
 ├── compose.yaml             # Docker Compose standard
-├── compose_debug.yaml       # Docker Compose debug
+├── compose.debug.yaml       # Docker Compose debug
 ├── vlan.config              # Création des VLANs (switch serveur VTP)
 ├── vtp.config               # Config VTP (server / client selon switch)
 ├── interfaces.config        # Config ports trunk et access
