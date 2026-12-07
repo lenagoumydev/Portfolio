@@ -139,12 +139,13 @@
     {
       "path": "topology-7",
       "category": "reseau",
-      "title": "Topologie 7 — Routeurs Active/Standby et switch multicouche",
-      "summary": "Redondance de passerelle (routeurs Active / Standby) derrière un switch multicouche 3650, 3 switches d'accès et 6 postes.",
+      "title": "Topologie 7 — Routage inter-VLAN sur switch L3",
+      "summary": "Routage entre les VLANs de 3 départements assuré par un switch core multicouche (SVI) et non par un routeur ; deux routeurs raccordés au core.",
       "stack": [
         "Cisco IOS",
-        "HSRP",
-        "Switch L3"
+        "VLAN",
+        "Switch L3",
+        "SVI"
       ],
       "status": "En cours",
       "image": "topology-7/docs/images/topologie.png"
