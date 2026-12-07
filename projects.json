@@ -1,57 +1,165 @@
 {
   "categories": [
-    {"id": "reseau", "title": "🌐 Réseau — Cisco Packet Tracer"},
-    {"id": "iac",    "title": "⚙️ Cloud & Infrastructure as Code"},
-    {"id": "tp",     "title": "📝 TP & exercices"},
-    {"id": "web",    "title": "🎨 Développement web"}
+    {
+      "id": "reseau",
+      "title": "🌐 Réseau — Cisco Packet Tracer"
+    },
+    {
+      "id": "iac",
+      "title": "⚙️ Cloud & Infrastructure as Code"
+    },
+    {
+      "id": "tp",
+      "title": "📝 TP & exercices"
+    },
+    {
+      "id": "web",
+      "title": "🎨 Développement web"
+    }
   ],
   "projects": [
     {
-      "path": "topology-1", "category": "reseau", "title": "Topologie 1 — VLANs & routage inter-VLAN",
+      "path": "topology-1",
+      "category": "reseau",
+      "title": "Topologie 1 — VLANs & routage inter-VLAN",
       "summary": "LAN segmenté en VLANs (IT, Marketing, Direction, serveurs) avec router-on-a-stick et DHCP relay.",
-      "stack": ["Cisco IOS", "VLAN", "802.1Q", "DHCP relay"], "status": "Terminé",
+      "stack": [
+        "Cisco IOS",
+        "VLAN",
+        "802.1Q",
+        "DHCP relay"
+      ],
+      "status": "Terminé",
       "image": "topology-1/diagrams/diagrame.png"
     },
     {
-      "path": "topology-2", "category": "reseau", "title": "Topologie 2 — VTP & services centralisés",
+      "path": "topology-2",
+      "category": "reseau",
+      "title": "Topologie 2 — VTP & services centralisés",
       "summary": "Propagation automatique des VLANs avec VTP, serveurs DHCP/DNS/Web dédiés et conteneur Docker de gestion des configs.",
-      "stack": ["Cisco IOS", "VTP", "Docker"], "status": "Terminé"
+      "stack": [
+        "Cisco IOS",
+        "VTP",
+        "Docker"
+      ],
+      "status": "Terminé"
     },
     {
-      "path": "topology-3", "category": "reseau", "title": "Topologie 3 — Haute disponibilité HSRP",
+      "path": "topology-3",
+      "category": "reseau",
+      "title": "Topologie 3 — Haute disponibilité HSRP",
       "summary": "Deux routeurs en actif/passif avec HSRP (preempt), VTP, routage inter-VLAN et DHCP relay.",
-      "stack": ["Cisco IOS", "HSRP", "VTP"], "status": "Terminé"
+      "stack": [
+        "Cisco IOS",
+        "HSRP",
+        "VTP"
+      ],
+      "status": "Terminé"
     },
     {
-      "path": "topology-4", "category": "reseau", "title": "Topologie 4 — Router-on-a-stick minimal",
+      "path": "topology-4",
+      "category": "reseau",
+      "title": "Topologie 4 — Router-on-a-stick minimal",
       "summary": "Topologie de référence : 2 VLANs, 1 switch 2960, 1 routeur ISR4331, avec commandes de vérification.",
-      "stack": ["Cisco IOS", "VLAN", "Router-on-a-stick"], "status": "Terminé",
+      "stack": [
+        "Cisco IOS",
+        "VLAN",
+        "Router-on-a-stick"
+      ],
+      "status": "Terminé",
       "image": "topology-4/docs/images/Topology-4.png"
     },
     {
-      "path": "terraform-ansible-v1", "category": "iac", "title": "Infrastructure AWS avec Terraform",
+      "path": "terraform-ansible-v1",
+      "category": "iac",
+      "title": "Infrastructure AWS avec Terraform",
       "summary": "Première prise en main de Terraform : instance EC2 Ubuntu, Security Group (SSH, HTTP, ICMP) dans un VPC.",
-      "stack": ["Terraform", "AWS", "EC2"], "status": "Terminé"
+      "stack": [
+        "Terraform",
+        "AWS",
+        "EC2"
+      ],
+      "status": "Terminé"
     },
     {
-      "path": "Tp-1", "category": "tp", "title": "TP 1",
+      "path": "Tp-1",
+      "category": "tp",
+      "title": "TP 1",
       "summary": "Travaux pratiques de formation (énoncé PDF et réponses).",
-      "stack": ["Réseau"], "status": "Terminé"
+      "stack": [
+        "Réseau"
+      ],
+      "status": "Terminé"
     },
     {
-      "path": "Tp-1-bis", "category": "tp", "title": "TP 1 bis",
+      "path": "Tp-1-bis",
+      "category": "tp",
+      "title": "TP 1 bis",
       "summary": "Suite du TP 1 (énoncé PDF et réponses).",
-      "stack": ["Réseau"], "status": "Terminé"
+      "stack": [
+        "Réseau"
+      ],
+      "status": "Terminé"
     },
     {
-      "path": "Tp-Dirigee", "category": "tp", "title": "TP dirigé",
+      "path": "Tp-Dirigee",
+      "category": "tp",
+      "title": "TP dirigé",
       "summary": "TP dirigé avec son fichier Packet Tracer (projet 1).",
-      "stack": ["Packet Tracer"], "status": "Terminé"
+      "stack": [
+        "Packet Tracer"
+      ],
+      "status": "Terminé"
     },
     {
-      "path": "HTML-CSS", "category": "web", "title": "HTML / CSS — Exemple d'article",
+      "path": "HTML-CSS",
+      "category": "web",
+      "title": "HTML / CSS — Exemple d'article",
       "summary": "Premiers pas en front-end : page d'article structurée, stylée en CSS et animée en JavaScript.",
-      "stack": ["HTML5", "CSS3", "JavaScript"], "status": "Terminé"
+      "stack": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "status": "Terminé"
+    },
+    {
+      "path": "topology-6",
+      "category": "reseau",
+      "title": "Topologie 6 — 3 VLANs et serveur DHCP",
+      "summary": "Segmentation en 3 VLANs (Marketing, Direction, Services) avec serveur DHCP centralisé et routage par un ISR4331.",
+      "stack": [
+        "Cisco IOS",
+        "VLAN",
+        "DHCP"
+      ],
+      "status": "En cours",
+      "image": "topology-6/docs/images/topologie.png"
+    },
+    {
+      "path": "topology-7",
+      "category": "reseau",
+      "title": "Topologie 7 — Routeurs Active/Standby et switch multicouche",
+      "summary": "Redondance de passerelle (routeurs Active / Standby) derrière un switch multicouche 3650, 3 switches d'accès et 6 postes.",
+      "stack": [
+        "Cisco IOS",
+        "HSRP",
+        "Switch L3"
+      ],
+      "status": "En cours",
+      "image": "topology-7/docs/images/topologie.png"
+    },
+    {
+      "path": "topology-8",
+      "category": "reseau",
+      "title": "Topologie 8 — Switch L2, routeur et serveur",
+      "summary": "Réseau compact : switch 2960 relié à un routeur ISR4331, deux PC et un serveur.",
+      "stack": [
+        "Cisco IOS",
+        "VLAN"
+      ],
+      "status": "En cours",
+      "image": "topology-8/docs/images/topologie.png"
     }
   ]
 }
