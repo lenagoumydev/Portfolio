@@ -5,6 +5,10 @@
       "title": "🌐 Réseau — Cisco Packet Tracer"
     },
     {
+      "id": "securite",
+      "title": "🔒 Sécurité réseau — pare-feu"
+    },
+    {
       "id": "iac",
       "title": "⚙️ Cloud & Infrastructure as Code"
     },
@@ -161,6 +165,46 @@
       ],
       "status": "En cours",
       "image": "topology-8/docs/images/topologie.png"
+    },
+    {
+      "path": "topology-9",
+      "category": "reseau",
+      "title": "Topologie 9 — Switch L3 et routeurs Active/Standby",
+      "summary": "3 départements (Marketing, IT, Direction) routés par un switch core 3650, avec deux routeurs ISR4331 Active et Standby.",
+      "stack": [
+        "Cisco IOS",
+        "VLAN",
+        "Switch L3"
+      ],
+      "status": "En cours",
+      "image": "topology-9/docs/images/topologie.png"
+    },
+    {
+      "path": "topology-10",
+      "category": "securite",
+      "title": "Topologie 10 — Pare-feu ASA 5505 (INSIDE / DMZ / OUTSIDE)",
+      "summary": "Réseau interne derrière un pare-feu ASA 5505 avec une zone DMZ (serveur) et une zone OUTSIDE reliée à un routeur.",
+      "stack": [
+        "Cisco ASA",
+        "Pare-feu",
+        "DMZ",
+        "Switch L3"
+      ],
+      "status": "En cours",
+      "image": "topology-10/docs/images/topologie.png"
+    },
+    {
+      "path": "topology-11",
+      "category": "reseau",
+      "title": "Topologie 11 — Router-on-a-stick, DHCP et serveur Web",
+      "summary": "Un switch 2960 et un routeur ISR4331 pour 3 postes, avec un serveur DHCP et un serveur Web.",
+      "stack": [
+        "Cisco IOS",
+        "VLAN",
+        "DHCP"
+      ],
+      "status": "En cours",
+      "image": "topology-11/docs/images/topologie.png"
     }
   ]
 }
