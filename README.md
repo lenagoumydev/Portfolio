@@ -18,34 +18,10 @@
 
 ## 👋 À propos de moi
 
+> 🎯 **À la recherche d'un stage / d'une alternance** en réseau, infrastructure ou DevOps — [me contacter](#-me-contacter)
+
 Je suis étudiante en informatique, spécialisée en **réseaux, infrastructure et automatisation**. Ce dépôt regroupe mes travaux pratiques, mes labs et mes projets — de la conception de topologies Cisco à l'automatisation d'infrastructure avec Terraform et Ansible, en passant par quelques bases en développement web.
 
-
----
-
-## 🛠️ Compétences techniques
-
-<div align="center">
-
-**Réseau & Infrastructure**
-
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Packet Tracer](https://img.shields.io/badge/Packet%20Tracer-0071C5?style=for-the-badge&logo=cisco&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-**Automatisation & DevOps**
-
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**Développement Web**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-</div>
 
 ---
 
@@ -97,12 +73,27 @@ Je suis étudiante en informatique, spécialisée en **réseaux, infrastructure 
 
 ---
 
-## 📊 Statistiques GitHub
+## 🛠️ Compétences techniques
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=lenagoumydev&show_icons=true&theme=default&hide_border=true&title_color=2C5F8A&icon_color=2C5F8A&text_color=333333"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lenagoumydev&layout=compact&hide_border=true&title_color=2C5F8A&text_color=333333"/>
+**Réseau & Infrastructure**
+
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Packet Tracer](https://img.shields.io/badge/Packet%20Tracer-0071C5?style=for-the-badge&logo=cisco&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+**Automatisation & DevOps**
+
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+**Développement Web**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 </div>
 
