@@ -1,0 +1,9 @@
+# DHCP Server:
+ports: 
+    clients:
+    server:
+
+pools: 
+    vlan_marketing:
+    vlan_accounts:
+    vlan_direction:
