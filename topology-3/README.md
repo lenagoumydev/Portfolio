@@ -10,6 +10,17 @@ Le réseau appartient au domaine VTP `ARTSHOP` et segmente l'entreprise en 4 VLA
  
 ---
  
+## 💡 À quoi ça sert ?
+
+Elle répond à un problème simple : si le routeur de sortie tombe, tout le réseau perd sa passerelle. Avec **HSRP**, deux routeurs partagent une adresse IP virtuelle ; le routeur actif répond, et le standby prend le relais automatiquement en cas de panne, sans changer la configuration des postes.
+
+**Cas d'usage réel :** tout réseau où une coupure de la passerelle est inacceptable (bureaux, sites de production).
+
+**Notions à retenir :**
+- HSRP : IP virtuelle, priorité, preempt
+- Redondance de passerelle
+- VTP et routage inter-VLAN
+
 ## Architecture générale
  
 ```

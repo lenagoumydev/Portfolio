@@ -10,6 +10,17 @@ L'architecture simule un environnement multi-département avec 4 VLANs distincts
  
 ---
  
+## 💡 À quoi ça sert ?
+
+Elle sert à gérer les VLANs depuis un seul switch : avec **VTP**, un switch *server* crée les VLANs et les switches *client* les reçoivent automatiquement, sans les recréer à la main. Les services (DHCP, DNS, intranet) sont regroupés dans un VLAN dédié, et un conteneur Docker sert de base pour automatiser la gestion des configurations.
+
+**Cas d'usage réel :** un site avec de nombreux switches où l'on veut éviter de répéter la même configuration VLAN partout.
+
+**Notions à retenir :**
+- VTP (server / client, domaine)
+- VLAN de services dédié
+- Conteneurisation avec Docker
+
 ## Architecture générale
  
 ```

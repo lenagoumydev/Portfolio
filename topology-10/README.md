@@ -7,6 +7,17 @@
 
 > Un pare-feu Cisco ASA 5505 sépare trois zones : le réseau interne (INSIDE), une DMZ hébergeant un serveur, et l'extérieur (OUTSIDE) relié à un routeur.
 
+## 💡 À quoi ça sert ?
+
+Elle montre comment un pare-feu **ASA 5505** sépare le réseau en trois zones : INSIDE (postes internes), DMZ (serveur accessible de l'extérieur) et OUTSIDE (Internet). Chaque zone a un niveau de sécurité, et le pare-feu décide quel trafic peut passer de l'une à l'autre.
+
+**Cas d'usage réel :** protéger le réseau interne tout en publiant un serveur (web, mail) vers l'extérieur.
+
+**Notions à retenir :**
+- Zones et niveaux de sécurité (`nameif`, `security-level`)
+- DMZ
+- NAT et listes de contrôle d'accès (ACL)
+
 ## 🗺️ Schéma
 
 ![Topologie 10](docs/images/topologie.png)

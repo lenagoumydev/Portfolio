@@ -7,6 +7,17 @@
 
 > Un switch core de niveau 3 assure le routage entre les VLANs des départements, à la place du routeur. Deux routeurs ISR4331 sont raccordés au core.
 
+## 💡 À quoi ça sert ?
+
+Elle sert à faire le routage entre VLANs **dans le switch core (L3)** plutôt que dans le routeur. Le trafic entre départements reste dans le cœur du réseau, ce qui évite l'aller-retour vers le routeur et supporte mieux la montée en charge. Les routeurs ne servent plus qu'à la sortie du réseau.
+
+**Cas d'usage réel :** réseaux d'entreprise où beaucoup de trafic circule entre départements.
+
+**Notions à retenir :**
+- Switch multicouche et interfaces SVI
+- `ip routing`
+- Architecture cœur / accès
+
 ## 📋 Consignes
 
 **Créer une topologie avec :**

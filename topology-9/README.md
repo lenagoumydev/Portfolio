@@ -7,6 +7,17 @@
 
 > Trois départements (Marketing, IT, Direction) reliés à un switch core multicouche 3650-24PS, lui-même raccordé à deux routeurs ISR4331 : `Active-Router` et `Standby-Router`.
 
+## 💡 À quoi ça sert ?
+
+Elle combine un switch core L3 qui dessert trois départements (Marketing, IT, Direction) et **deux routeurs** (Active et Standby) pour que la sortie du réseau reste disponible si l'un d'eux tombe.
+
+**Cas d'usage réel :** entreprise qui veut un cœur de réseau performant et une sortie vers l'extérieur sans point de défaillance unique.
+
+**Notions à retenir :**
+- Architecture cœur / accès
+- Redondance de routeurs (Active / Standby)
+- Routage inter-VLAN
+
 ## 🗺️ Schéma
 
 ![Topologie 9](docs/images/topologie.png)

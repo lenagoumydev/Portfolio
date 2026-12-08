@@ -7,6 +7,16 @@
 
 > Réseau compact : un switch 2960 (Switch-L2) relié à un routeur ISR4331, avec deux PC et un serveur.
 
+## 💡 À quoi ça sert ?
+
+Maquette compacte : un switch 2960 relié à un routeur ISR4331, avec deux PC et un serveur. Elle permet de tester la connexion d'un switch d'accès, d'un serveur et d'un routeur sur un réseau minimal. *À préciser : le rôle exact du serveur et la configuration testée.*
+
+**Cas d'usage réel :** banc d'essai pour valider une configuration avant de la déployer dans une topologie plus grande.
+
+**Notions à retenir :**
+- Switch d'accès et lien vers le routeur
+- Connexion d'un serveur au réseau
+
 ## 🗺️ Schéma
 
 ![Topologie 8](docs/images/topologie.png)

@@ -8,6 +8,17 @@ Ce projet représente une infrastructure réseau locale (LAN) segmentée en **pl
  
 ---
  
+## 💡 À quoi ça sert ?
+
+Elle montre comment isoler plusieurs services d'une entreprise (IT, Marketing, Direction, serveurs) sur un même réseau physique, tout en les laissant communiquer de façon contrôlée par un seul routeur. Chaque VLAN a sa propre sous-interface sur le routeur (*router-on-a-stick*), et un relais DHCP distribue les adresses depuis un serveur central.
+
+**Cas d'usage réel :** une PME dont les départements ne doivent pas voir le trafic des autres, avec un seul routeur et un seul serveur DHCP.
+
+**Notions à retenir :**
+- VLAN et trunk 802.1Q
+- Sous-interfaces du routeur (router-on-a-stick)
+- DHCP relay (`ip helper-address`)
+
 ## Architecture générale
  
 ```

@@ -7,6 +7,17 @@
 
 > Un switch 2960 relié à un routeur ISR4331 par un seul lien, avec trois postes (dont un poste « Stagiaire »), un serveur DHCP et un serveur Web.
 
+## 💡 À quoi ça sert ?
+
+Elle illustre un réseau d'entreprise simple : trois postes (dont un poste « Stagiaire »), un serveur DHCP pour les adresses et un serveur Web, tous reliés à un switch et routés par un seul routeur. Elle sert à vérifier que les postes obtiennent une adresse et accèdent au service web.
+
+**Cas d'usage réel :** petit site avec services internes (intranet, DHCP) derrière un routeur.
+
+**Notions à retenir :**
+- Router-on-a-stick
+- Serveur DHCP et serveur Web
+- Tests d'accès aux services
+
 ## 🗺️ Schéma
 
 ![Topologie 11](docs/images/topologie.png)

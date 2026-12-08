@@ -7,6 +7,17 @@
 
 > Segmentation d'un réseau en 3 VLANs (Marketing, Direction, Services) avec un serveur DHCP centralisé et un routeur ISR4331.
 
+## 💡 À quoi ça sert ?
+
+Elle regroupe trois départements (Marketing, Direction, Services) dans des VLANs séparés, avec un serveur DHCP central qui donne leur adresse aux postes. Un seul routeur ISR4331 relie les VLANs entre eux.
+
+**Cas d'usage réel :** petite structure qui veut séparer ses services et centraliser l'attribution des adresses IP.
+
+**Notions à retenir :**
+- Segmentation par VLAN
+- Serveur DHCP centralisé et relais DHCP
+- Routage inter-VLAN par le routeur
+
 ## 🗺️ Schéma
 
 ![Topologie 6](docs/images/topologie.png)

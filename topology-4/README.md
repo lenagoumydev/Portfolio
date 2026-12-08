@@ -10,6 +10,17 @@ Deux postes appartenant à deux VLANs différents (RH et Marketing) communiquent
  
 ---
  
+## 💡 À quoi ça sert ?
+
+C'est la version minimale du *router-on-a-stick* : un switch, un routeur, deux VLANs. Elle sert de maquette de référence pour comprendre et valider le principe avant de l'intégrer dans une architecture plus grande, avec des commandes de vérification pour contrôler chaque étape.
+
+**Cas d'usage réel :** base pour apprendre et dépanner le routage inter-VLAN.
+
+**Notions à retenir :**
+- Port access et port trunk
+- Sous-interfaces dot1Q
+- Commandes `show` de vérification
+
 ## Architecture générale
  
 ```

@@ -12,6 +12,17 @@ Ce projet utilise **Terraform** pour déployer automatiquement une infrastructur
  
 ---
  
+## 💡 À quoi ça sert ?
+
+Elle montre comment décrire un serveur et son réseau dans du code, au lieu de cliquer dans la console AWS. Le même code peut recréer ou détruire l'infrastructure en une commande, ce qui la rend reproductible et versionnable.
+
+**Cas d'usage réel :** déploiement rapide et identique d'environnements de test ou de production dans le cloud.
+
+**Notions à retenir :**
+- Infrastructure as Code (`init`, `plan`, `apply`, `destroy`)
+- VPC, sous-réseau, Security Group
+- Instance EC2 accessible en SSH
+
 ## Architecture déployée sur AWS
  
 ```
